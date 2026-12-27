@@ -6,7 +6,7 @@ AI Engineer con background en Ingeniería Biomédica y Electrónica (UNC), espec
 - Profundizo en arquitecturas de **agentes** (LangGraph, Model Context Protocol) y en frameworks de **evaluación** (RAGAS, DeepEval, LangSmith) para medir precisión y confiabilidad antes de producción.
 - Experiencia coordinando equipos técnicos en investigación aplicada (Laboratorio de Investigación y Desarrollo de Software e Inteligencia Artificial LIDeSIA de la FCEFyN UNC (https://lidesia.com)
 
-**Portfolio interactivo (demos en vivo, no capturas):** [.]
+**Portfolio interactivo:** [.]
 
 ---
 
