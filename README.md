@@ -1,4 +1,4 @@
-### Lourdes Aybar — AI Product Builder & AI Engineer
+### Lourdes Aybar — AI Engineer & AI Product Builder
 
 AI Engineer con background en Ingeniería Biomédica y Electrónica (UNC), especializada en llevar soluciones de IA generativa a producción con foco en calidad y trazabilidad.
 
