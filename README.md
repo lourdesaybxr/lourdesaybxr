@@ -4,9 +4,9 @@ AI Engineer con background en Ingeniería Biomédica y Electrónica (UNC), espec
 
 - Diseño pipelines **RAG** end-to-end (LangChain, bases vectoriales) e integro APIs REST en Python.
 - Profundizo en arquitecturas de **agentes** (LangGraph, Model Context Protocol) y en frameworks de **evaluación** (RAGAS, DeepEval, LangSmith) para medir precisión y confiabilidad antes de producción.
-- Experiencia coordinando equipos técnicos en investigación aplicada (Laboratorio de Investigación y Desarrollo de Software e Inteligencia Artificial LIDeSIA de la FCEFyN UNC (https://lidesia.com)
+- Experiencia coordinando equipos técnicos en investigación aplicada (Laboratorio de Investigación y Desarrollo de Software e Inteligencia Artificial **[LIDeSIA](https://lidesia.com)** de la FCEFyN Universidad Nacional de Córdoba.
 
-**Portfolio interactivo:** [.]
+**[Portfolio interactivo — RAG, Agentes y Evaluación](https://github.com/lourdesaybxr/PORTFOLIO)**
 
 ---
 
