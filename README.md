@@ -4,7 +4,7 @@ AI Engineer con background en Ingeniería Biomédica y Electrónica (UNC), espec
 
 - Diseño pipelines **RAG** end-to-end (LangChain, bases vectoriales) e integro APIs REST en Python.
 - Profundizo en arquitecturas de **agentes** (LangGraph, Model Context Protocol) y en frameworks de **evaluación** (RAGAS, DeepEval, LangSmith) para medir precisión y confiabilidad antes de producción.
-- Experiencia coordinando equipos técnicos en investigación aplicada ([LIDeSIA – UNC] (https://lidesia.org)) y en implementación de IA para el ámbito judicial (UBA – IALAB), aplicando estándares de Responsible AI.
+- Experiencia coordinando equipos técnicos en investigación aplicada ([LIDeSIA – UNC] (https://lidesia.com)) y en implementación de IA para el ámbito judicial (UBA – IALAB), aplicando estándares de Responsible AI.
 
 **Portfolio interactivo (demos en vivo, no capturas):** [.]
 
